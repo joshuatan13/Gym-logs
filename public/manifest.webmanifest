@@ -1,0 +1,17 @@
+{
+  "name": "Lift Log",
+  "short_name": "Lift Log",
+  "description": "Personal gym tracker with time-aware suggestions and a back-pain coach.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0a0a0d",
+  "theme_color": "#0a0a0d",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
